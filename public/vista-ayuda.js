@@ -2,7 +2,7 @@ import { h, pintarEn } from './dom.js';
 
 const SECCIONES = [
   ['La idea', [
-    'Todo es un bloque: un sustantivo, un verbo, un enunciado, quién lo dijo, la evidencia.',
+    'Todo es un bloque: un sustantivo, un verbo, un enunciado.',
     'Una flecha une dos bloques con una frase. También puede tener un extremo suelto, o los dos, y conectarse después.',
     'La herramienta no sabe qué significa ninguna frase: el significado lo das tú al usarlas.',
   ]],

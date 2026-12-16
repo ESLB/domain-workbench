@@ -1,11 +1,11 @@
 # Domain workbench
 
-Herramienta personal y local para mapear un dominio: conceptos, lo que se dice
-de ellos, quién lo dijo y con qué se respalda.
+Herramienta personal y local para mapear un dominio con **bloques** y las
+relaciones entre ellos, que se dibujan como **flechas**. Se ve como tabla o como
+mapa.
 
-Todo se hace con dos piezas, **bloques** y **flechas**. Es un servidor mínimo en
-Node y una página HTML con JavaScript: sin dependencias, sin paso de build y sin
-peticiones a internet.
+Es un servidor mínimo en Node y una página HTML con JavaScript: sin
+dependencias, sin paso de build y sin peticiones a internet.
 
 ## Cómo correrlo
 
@@ -28,15 +28,15 @@ Variables de entorno opcionales: `PUERTO` (por defecto 4320) y `DOMINIO_DATOS`
 
 ## La idea
 
-- Un **bloque** es un texto: un sustantivo, un verbo, un enunciado, una fuente,
-  quien lo dijo. No tiene tipo. Puede llevar adjuntos (enlaces y archivos).
-- Una **flecha** une dos bloques con una frase («depende de», «se contradice
-  con») y un sentido: → o, si la misma frase vale en los dos, ↔.
+- Un **bloque** es un texto: un sustantivo, un verbo, un enunciado. No tiene
+  tipo. Puede llevar adjuntos (enlaces y archivos).
+- Una **flecha** es una relación: une dos bloques con una frase («depende de»,
+  «contiene») y un sentido: → o, si la misma frase vale en los dos, ↔.
 - Los dos llevan descripción, varios tags, un color y personas. Los bloques,
   además, focos: cada foco es un mapa con solo una parte.
 - La herramienta no da significado a ninguna frase, tag o color: eso lo decide
   quien la usa.
-- Las flechas solo unen bloques. Para respaldar o discutir una relación, se
+- Las flechas solo unen bloques. Para relacionar algo con una relación, se
   escribe como bloque («El préstamo consume ejemplares») y se conecta.
 
 ## Reglas
