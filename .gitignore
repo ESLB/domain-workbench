@@ -1,0 +1,4 @@
+# Datos reales: nunca se versionan.
+datos/
+node_modules/
+*.log

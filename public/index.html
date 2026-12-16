@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Domain workbench</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/estilos.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="barra">
+    <h1>Domain workbench</h1>
+    <div class="segmento" id="vistas" role="group" aria-label="Vista">
+      <button type="button" data-vista="bloques">Bloques</button>
+      <button type="button" data-vista="flechas">Flechas</button>
+      <button type="button" data-vista="mapa">Mapa</button>
+    </div>
+    <select id="foco" class="filtro" aria-label="Foco" title="Ver todo o solo lo marcado en un foco"></select>
+    <div class="barra-fin">
+      <span id="estado-guardado" class="estado-guardado" role="status"></span>
+      <button type="button" id="abrir-listas" title="Renombrar o eliminar focos, tags, colores y personas">Listas</button>
+      <button type="button" id="abrir-ayuda">Ayuda</button>
+      <button type="button" id="crear-flecha" title="Crear una flecha suelta, para conectarla después">+ Flecha</button>
+      <button type="button" id="crear-bloque" class="primario" title="Crear un bloque (N)">+ Bloque</button>
+    </div>
+  </header>
+
+  <div class="barra barra-filtros" role="search">
+    <input type="search" id="buscar" class="buscar" placeholder="Buscar ( / )" aria-label="Buscar" autocomplete="off" spellcheck="false">
+    <select class="filtro" data-filtro="tag" aria-label="Tag"></select>
+    <select class="filtro" data-filtro="color" aria-label="Color"></select>
+    <select class="filtro" data-filtro="persona" aria-label="Persona"></select>
+    <select class="filtro" data-filtro="frase" aria-label="Frase"></select>
+    <select class="filtro" data-filtro="conexion" aria-label="Conexiones"></select>
+    <span id="resultados" class="resultados" role="status"></span>
+    <button type="button" id="seleccionar-resultados" hidden>Seleccionar</button>
+    <button type="button" id="quitar-filtros" hidden>Quitar filtros</button>
+    <label id="orden-marco" class="orden">Orden <select id="orden" class="filtro" aria-label="Orden"></select></label>
+  </div>
+
+  <div id="aviso" class="aviso" role="alert" hidden></div>
+
+  <main>
+    <section id="vista-tabla" class="vista-tabla" aria-label="Tabla"></section>
+    <section id="vista-mapa" class="vista-mapa" aria-label="Mapa" hidden></section>
+    <aside id="detalle" class="detalle" aria-label="Detalle"></aside>
+    <button type="button" id="mostrar-detalle" class="mostrar-detalle" hidden>« Detalle</button>
+  </main>
+
+  <div id="selector" class="selector" popover></div>
+  <input type="file" id="archivos" multiple hidden>
+  <div id="tostada" class="tostada" role="status" hidden></div>
+  <dialog id="dialogo-listas" class="dialogo" aria-label="Listas"></dialog>
+  <dialog id="dialogo-ayuda" class="dialogo" aria-label="Ayuda"></dialog>
+</body>
+</html>

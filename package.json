@@ -1,0 +1,16 @@
+{
+  "name": "domain-workbench",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Herramienta personal y local para mapear un dominio con bloques y flechas.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@10.2.1"
+}

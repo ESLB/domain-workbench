@@ -1,0 +1,417 @@
+{
+  "version": 1,
+  "revision": 0,
+  "personas": [
+    {
+      "id": "ana",
+      "nombre": "Ana"
+    },
+    {
+      "id": "bruno",
+      "nombre": "Bruno"
+    }
+  ],
+  "tags": [
+    {
+      "id": "glosario",
+      "nombre": "glosario"
+    },
+    {
+      "id": "regla",
+      "nombre": "regla"
+    },
+    {
+      "id": "fuente",
+      "nombre": "fuente"
+    }
+  ],
+  "colores": [
+    {
+      "id": "validar",
+      "nombre": "Por validar",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "acordado",
+      "nombre": "Acordado",
+      "color": "#22a559"
+    }
+  ],
+  "focos": [
+    {
+      "posiciones": {},
+      "id": "prestamo",
+      "nombre": "Préstamo"
+    }
+  ],
+  "posiciones": {},
+  "bloques": [
+    {
+      "titulo": "Socio",
+      "descripcion": "Persona inscrita en la biblioteca. Hay dos clases:\n\n- **Adulto**\n- **Infantil**, con un adulto responsable",
+      "color": null,
+      "tags": [
+        "glosario"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [],
+      "adjuntos": [],
+      "id": "socio"
+    },
+    {
+      "titulo": "Préstamo",
+      "descripcion": "",
+      "color": null,
+      "tags": [
+        "glosario"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [
+        "prestamo"
+      ],
+      "adjuntos": [],
+      "id": "prestamo"
+    },
+    {
+      "titulo": "Ejemplar",
+      "descripcion": "La copia física. No es lo mismo que el libro.",
+      "color": null,
+      "tags": [
+        "glosario"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [
+        "prestamo"
+      ],
+      "adjuntos": [],
+      "id": "ejemplar"
+    },
+    {
+      "titulo": "Libro",
+      "descripcion": "",
+      "color": null,
+      "tags": [
+        "glosario"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [],
+      "adjuntos": [],
+      "id": "libro"
+    },
+    {
+      "titulo": "Multa",
+      "descripcion": "",
+      "color": null,
+      "tags": [
+        "glosario"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [
+        "prestamo"
+      ],
+      "adjuntos": [],
+      "id": "multa"
+    },
+    {
+      "titulo": "Renovar",
+      "descripcion": "",
+      "color": null,
+      "tags": [
+        "glosario"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [
+        "prestamo"
+      ],
+      "adjuntos": [],
+      "id": "renovar"
+    },
+    {
+      "titulo": "Un préstamo dura dos semanas",
+      "descripcion": "",
+      "color": "acordado",
+      "tags": [
+        "regla"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [
+        "prestamo"
+      ],
+      "adjuntos": [],
+      "id": "dos-semanas"
+    },
+    {
+      "titulo": "Un préstamo dura tres semanas",
+      "descripcion": "",
+      "color": "validar",
+      "tags": [
+        "regla"
+      ],
+      "personas": [
+        "ana"
+      ],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [
+        "prestamo"
+      ],
+      "adjuntos": [],
+      "id": "tres-semanas"
+    },
+    {
+      "titulo": "Reglamento de la biblioteca",
+      "descripcion": "",
+      "color": null,
+      "tags": [
+        "fuente"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [
+        "prestamo"
+      ],
+      "adjuntos": [
+        {
+          "id": "a1",
+          "tipo": "enlace",
+          "nombre": "Reglamento (ejemplo)",
+          "url": "https://example.com/reglamento"
+        }
+      ],
+      "id": "reglamento"
+    },
+    {
+      "titulo": "Reunión con el mostrador",
+      "descripcion": "Lo mencionaron de palabra. Falta saber si es una excepción.",
+      "color": null,
+      "tags": [
+        "fuente"
+      ],
+      "personas": [
+        "ana",
+        "bruno"
+      ],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [
+        "prestamo"
+      ],
+      "adjuntos": [],
+      "id": "reunion"
+    },
+    {
+      "titulo": "Categoría",
+      "descripcion": "",
+      "color": null,
+      "tags": [
+        "glosario"
+      ],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [],
+      "adjuntos": [],
+      "id": "categoria"
+    },
+    {
+      "titulo": "Reserva",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "focos": [],
+      "adjuntos": [],
+      "id": "reserva"
+    }
+  ],
+  "flechas": [
+    {
+      "frase": "solicita",
+      "doble": false,
+      "de": "socio",
+      "a": "prestamo",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f1"
+    },
+    {
+      "frase": "consume",
+      "doble": false,
+      "de": "prestamo",
+      "a": "ejemplar",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f2"
+    },
+    {
+      "frase": "es copia de",
+      "doble": false,
+      "de": "ejemplar",
+      "a": "libro",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f3"
+    },
+    {
+      "frase": "depende de",
+      "doble": false,
+      "de": "multa",
+      "a": "prestamo",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f4"
+    },
+    {
+      "frase": "habla de",
+      "doble": false,
+      "de": "dos-semanas",
+      "a": "prestamo",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f5"
+    },
+    {
+      "frase": "habla de",
+      "doble": false,
+      "de": "tres-semanas",
+      "a": "prestamo",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f6"
+    },
+    {
+      "frase": "se contradice con",
+      "doble": true,
+      "de": "dos-semanas",
+      "a": "tres-semanas",
+      "descripcion": "",
+      "color": "validar",
+      "tags": [],
+      "personas": [
+        "ana"
+      ],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f7"
+    },
+    {
+      "frase": "se confirma con",
+      "doble": false,
+      "de": "dos-semanas",
+      "a": "reglamento",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f8"
+    },
+    {
+      "frase": "se confirma con",
+      "doble": false,
+      "de": "tres-semanas",
+      "a": "reunion",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f9"
+    },
+    {
+      "frase": "extiende",
+      "doble": false,
+      "de": "renovar",
+      "a": "prestamo",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f10"
+    },
+    {
+      "frase": "depende de",
+      "doble": false,
+      "de": "renovar",
+      "a": null,
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f11"
+    },
+    {
+      "frase": "contiene",
+      "doble": false,
+      "de": "categoria",
+      "a": "categoria",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f12"
+    },
+    {
+      "frase": "pertenece a",
+      "doble": false,
+      "de": "libro",
+      "a": "categoria",
+      "descripcion": "",
+      "color": null,
+      "tags": [],
+      "personas": [],
+      "creado": "2026-12-15T15:00:00.000Z",
+      "editado": "2026-12-15T15:00:00.000Z",
+      "id": "f13"
+    }
+  ]
+}
